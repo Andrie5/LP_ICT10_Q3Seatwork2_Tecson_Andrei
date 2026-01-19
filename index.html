@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT';
+            background: #4f8d73;
+        }
+        .card {
+            width: 600px;
+            margin: 50px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+        h1{
+            font-family: 'Gill Sans', 'Gill Sans MT';
+            color: white;
+            text-align: center;
+            font-size: 50px;
+        }
+        h2{
+            font-size: 30px;
+        }
+        button{
+             background-color: rgb(61, 134, 119);
+             color: whitesmoke;
+        }
+    </style>
+
+    <title>3rd Quarter Seatwork 2</title>
+</head>
+<body>
+
+    <center>
+    <h1><strong>Seatwork 2 Third Quarter</strong></h1>
+
+    <div class="card">
+        <h2><strong>Intramurals Team Checker</strong></h2>
+        <br>
+
+        <label><strong>Are you registered online?</strong></label><br>
+        <input type="radio" name="registered" value="yes" checked> Yes
+        <input type="radio" name="registered" value="no"> No
+        <br><br>
+
+        <label><strong>Do you have a medical clearance?</strong></label><br>
+        <input type="radio" name="medical" value="yes" checked> Yes
+        <input type="radio" name="medical" value="no"> No
+        <br><br>
+
+        <label><strong><strong>Grade Level:</strong></strong></label><br>
+        <input type="text" id="grade" placeholder="e.g. 7">
+        <br><br>
+
+        <label><strong>Section:</strong></label><br>
+        <input type="text" id="section" placeholder="e.g. Ruby">
+        <br><br><br><br>
+
+        <button onclick="validateAndCheck()">Check Eligibility</button>
+        <br>
+
+        <div id="result"></div>
+    </div>
+    </center>
+<py-script src="main.py"></py-script>
+</body>
+</html>
